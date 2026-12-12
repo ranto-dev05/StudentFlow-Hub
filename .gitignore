@@ -1,0 +1,16 @@
+# Dependencias y compilación
+node_modules/
+dist/
+
+# Entornos y secretos
+.env
+.env.*
+
+# Python
+__pycache__/
+.venv/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
