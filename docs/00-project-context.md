@@ -23,4 +23,49 @@ Estudiantes nuevos de Ingeniería en Computación e Informática de la UNAB, en 
 - **Información dispersa:** la información está repartida en internet y en redes sociales como Instagram. La primera vez, cuesta saber qué canal, sitio o cuenta corresponde a cada tema.
 - **Barreras para preguntar:** a los estudiantes nuevos les cuesta orientarse en un entorno desconocido. Muchos no consultan al centro de alumnos por vergüenza o porque no saben quiénes son sus representantes.
 
-> Documento pendiente de elaboración.
+## Alcance
+
+### Incluye
+
+- **Preguntas frecuentes:** respuestas a las dudas habituales de los estudiantes nuevos.
+- **Guía de toma de ramos:** explicación paso a paso, con imágenes.
+- **Contactos de apoyo:** correos institucionales de las directoras de carrera y datos del centro de alumnos.
+- **Malla curricular interactiva:** permite marcar los ramos aprobados a medida que se avanza.
+
+> Pendiente: confirmar si la sección **Comunidad estudiantil** (redes sociales oficiales y equipos estudiantiles), incluida en el README, forma parte del MVP.
+
+### No incluye
+
+- Cuentas de usuario, inicio de sesión ni contraseñas.
+- Servidor o base de datos: el progreso de la malla se guarda solo en el navegador de cada estudiante y no se sincroniza entre dispositivos.
+- Otras carreras de la UNAB, por ahora.
+- Reemplazar los canales oficiales de la universidad: la plataforma los complementa.
+
+## Restricciones y principios
+
+### Restricciones
+
+- Proyecto académico, sin fines de lucro y sin presupuesto.
+- Sin backend: la plataforma es un sitio estático publicado en GitHub Pages.
+- Debe estar disponible antes del ingreso de la generación de febrero de 2027.
+
+### Principios
+
+- **Información verificada:** todo dato universitario se verifica con fuentes oficiales antes de publicarse.
+- **Privacidad:** no se almacenan credenciales ni datos personales de estudiantes.
+- **Complementar, no reemplazar:** la plataforma orienta y enlaza a los canales oficiales.
+- **Simplicidad:** cada decisión prioriza que un estudiante nuevo no se pierda.
+
+## Glosario
+
+| Término | Significado |
+| --- | --- |
+| Malla curricular | Plan de estudios de la carrera, con todos sus ramos organizados por semestre. |
+| Ramo | Asignatura o curso de la carrera. |
+| Toma de ramos | Proceso de inscripción de asignaturas al inicio de cada período académico. |
+| Centro de alumnos | Organización que representa a los estudiantes de la carrera. |
+| DGDE | Pendiente: verificar el nombre oficial y sus funciones. |
+
+## Equipo
+
+> Pendiente: integrantes y roles, cuando el equipo esté definido.
