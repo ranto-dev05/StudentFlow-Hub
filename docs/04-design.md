@@ -9,4 +9,8 @@ Diseño de la interfaz y de la experiencia de usuario.
 - **Cercana:** amigable con el alumnado nuevo.
 - **Llamativa con moderación:** atractiva, pero sin saturar ni distraer.
 
+## Referencias
+
+- Una referencia de página para guiarnos en el diseño es https://www.educarchile.cl.
+
 > Documento pendiente de elaboración.
