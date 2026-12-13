@@ -21,7 +21,41 @@ Como proyecto académico, el equipo también busca aprender durante su desarroll
 
 ## Validación de la problemática
 
-Mediante una encuesta que habrá en la página, con un bloque para que puedan responder.
+La validación se hace en dos momentos: antes de construir, para confirmar que el problema es real, y después de publicar, para medir si la plataforma lo resuelve.
+
+### Antes del desarrollo: encuesta a estudiantes de cursos superiores
+
+Una encuesta corta y anónima a estudiantes que ya vivieron su primer año en la carrera.
+
+| Aspecto | Definición |
+| --- | --- |
+| **A quién** | Estudiantes de segundo y tercer año de Ingeniería en Computación e Informática. |
+| **Cuántas respuestas** | Al menos 20. |
+| **Herramienta** | Google Forms, sin recopilar correos ni nombres (RNF-02). |
+| **Duración** | Menos de 3 minutos para responder. |
+| **Difusión** | Centro de alumnos y grupos de la carrera. |
+| **Plazo** | Una semana abierta. |
+
+**Preguntas propuestas:**
+
+1. ¿En qué año ingresaste a la carrera?
+2. En tu primer semestre, ¿qué tan difícil fue encontrar la información que necesitabas? (escala de 1 a 5)
+3. ¿Qué te costó más encontrar? (toma de ramos, malla curricular, contactos de las directoras o la DGDE, centro de alumnos, becas y beneficios, otro)
+4. ¿Dónde buscabas la información? (sitio de la UNAB, Instagram, grupos de WhatsApp, compañeros, otro)
+5. ¿Alguna vez dejaste de preguntar algo por vergüenza o por no saber a quién acudir? (sí / no)
+6. ¿Usarías una página que reúna toda esta información? (sí / tal vez / no)
+7. ¿Qué te habría gustado saber en tu primera semana? (respuesta abierta, opcional)
+
+**Cuándo se considera validado el problema:** si al menos el 60 % de las respuestas califica la búsqueda de información con 3 o más en la escala de dificultad.
+
+**Cómo se usan los resultados:**
+- Los temas más difíciles de encontrar (pregunta 3) definen qué contenido va primero y ayudan a revisar las prioridades de los requisitos.
+- La pregunta 5 confirma o descarta la barrera de la vergüenza identificada en el contexto, que justifica la sección "¿A quién acudo?" (RF-10).
+- Las respuestas abiertas alimentan las preguntas frecuentes.
+
+### Después de publicar: encuesta en la página
+
+Mediante una encuesta que habrá en la página, con un bloque para que puedan responder. Se aplicará en la Fase 5 (validación con estudiantes) y medirá la Meta 2.
 
 ## Partes interesadas
 
