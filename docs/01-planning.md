@@ -6,11 +6,13 @@ Desarrollar un producto mínimo viable (MVP) de StudentFlow-Hub que, antes del i
 
 ## Objetivos específicos
 
-Meta 1: Ver cuánta gente ve la página y si esta le entrega una solución concreta. Mantener abajo una barra para que coloquen comentarios acerca de su experiencia con la página.
+Meta 1: Ver cuánta gente ve la página y si esta le entrega una solución concreta. Mantener abajo un enlace a un formulario externo para que dejen comentarios acerca de su experiencia con la página (RF-08). Durante marzo de 2027, la página debe registrar al menos 100 visitas, medidas de forma anónima y sin cookies (RNF-10), y el formulario debe recibir al menos 15 respuestas.
 
 Meta 2 (la más desafiante): Lograr que la plataforma sea útil de verdad para la generación que ingresa en febrero de 2027. Durante marzo de 2027, al menos 30 estudiantes nuevos de la carrera deben usar la malla interactiva, y al menos el 70 % de quienes respondan la encuesta de satisfacción deben indicar que encontraron lo que buscaban en menos de 5 minutos.
 
 Es la meta más difícil porque no depende solo de construir la página: exige publicarla a tiempo, que los estudiantes la conozcan y la prefieran frente a otros canales, y medir los resultados sin guardar datos personales.
+
+**Cómo se miden las metas:** las visitas se cuentan con la herramienta de medición anónima (RNF-10). La satisfacción y el tiempo para encontrar la información se miden con el mismo formulario de comentarios de la Meta 1, que funciona como encuesta de satisfacción. Las cifras de ambas metas son una propuesta inicial y se ajustarán con los resultados de la encuesta de validación.
 
 ## Objetivos de aprendizaje
 
