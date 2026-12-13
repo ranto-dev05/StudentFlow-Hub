@@ -2,19 +2,22 @@
 
 ## Objetivo general
 
-Queremos lograr levantar un producto mínimo viable para mantener un orden en el proyecto y, lo más importante, mantener la lógica de pensar la construcción con los posibles problemas.
+Desarrollar un producto mínimo viable (MVP) de StudentFlow-Hub que, antes del ingreso de febrero de 2027, permita a los estudiantes nuevos de Ingeniería en Computación e Informática de la UNAB encontrar en un solo lugar la información esencial de su primer año y orientarse de forma autónoma.
 
 ## Objetivos específicos
 
-Meta 1: Pensar como un informático para resolver los problemas, transformándolos en problemas pequeños para empezar a resolverlos.
+Meta 1: Ver cuánta gente ve la página y si esta le entrega una solución concreta. Mantener abajo una barra para que coloquen comentarios acerca de su experiencia con la página.
 
-Meta 2: Mantener metas medibles con el progreso y funcionamiento de este proyecto.
-
-Meta 3: Ver cuánta gente ve la página y si esta le entrega una solución concreta. Mantener abajo una barra para que coloquen comentarios acerca de su experiencia con la página.
-
-Meta 4 (la más desafiante): Lograr que la plataforma sea útil de verdad para la generación que ingresa en febrero de 2027. Durante marzo de 2027, al menos 30 estudiantes nuevos de la carrera deben usar la malla interactiva, y al menos el 70 % de quienes respondan la encuesta de satisfacción deben indicar que encontraron lo que buscaban en menos de 5 minutos.
+Meta 2 (la más desafiante): Lograr que la plataforma sea útil de verdad para la generación que ingresa en febrero de 2027. Durante marzo de 2027, al menos 30 estudiantes nuevos de la carrera deben usar la malla interactiva, y al menos el 70 % de quienes respondan la encuesta de satisfacción deben indicar que encontraron lo que buscaban en menos de 5 minutos.
 
 Es la meta más difícil porque no depende solo de construir la página: exige publicarla a tiempo, que los estudiantes la conozcan y la prefieran frente a otros canales, y medir los resultados sin guardar datos personales.
+
+## Objetivos de aprendizaje
+
+Como proyecto académico, el equipo también busca aprender durante su desarrollo. Queremos lograr levantar un producto mínimo viable para mantener un orden en el proyecto y, lo más importante, mantener la lógica de pensar la construcción con los posibles problemas.
+
+- Pensar como un informático para resolver los problemas, transformándolos en problemas pequeños para empezar a resolverlos.
+- Mantener metas medibles con el progreso y funcionamiento de este proyecto.
 
 ## Validación de la problemática
 
