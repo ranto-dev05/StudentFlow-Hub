@@ -67,6 +67,35 @@ La universidad es una entidad interesada, junto con las directoras, los alumnos,
 
 Primer hito: el día 12-12-2026 se inicia la documentación principal, antes de dar inicio al proyecto con el desarrollo de software.
 
+**Supuestos:** equipo pequeño (de 1 a 3 personas) con una disponibilidad aproximada de 8 a 10 horas semanales durante las vacaciones. Si el equipo o el tiempo cambian, se ajustan las fechas.
+
+**Meta final:** la plataforma publicada el **12-02-2027**, antes del ingreso de la generación 2027.
+
+| Hito | Fechas | Qué se logra | Fase del Roadmap |
+| --- | --- | --- | --- |
+| **H0. Inicio de la documentación** | 12-12-2026 | Repositorio organizado y documentación base creada. | Fase 0 |
+| **H1. Documentación cerrada** | 15-12 al 19-12-2026 | Contexto, planificación, requisitos, arquitectura y diseño en `develop`. Se resuelven los Issues #6 y #7 y las decisiones de diseño (paleta y carrusel). Primera versión de la documentación en `main`. | Fases 1 a 3 |
+| **H2. Encuesta de validación** | 16-12 al 23-12-2026 | Encuesta abierta durante una semana, con al menos 20 respuestas. | Fase 1 |
+| **H3. Resultados de la encuesta** | 26-12 al 28-12-2026 | Problema validado o descartado. Se ajustan las prioridades de los requisitos según los resultados. | Fase 2 |
+| **H4. Proyecto configurado y datos listos** | 28-12-2026 al 04-01-2027 | Proyecto creado con Vite, TypeScript y Tailwind CSS, publicado en GitHub Pages como página vacía. Datos oficiales de la malla (ramos, créditos y prerrequisitos), contactos y preguntas frecuentes cargados en archivos JSON. | Fase 4 |
+| **H5. Primer bloque de funcionalidades** | 04-01 al 17-01-2027 | Contactos y "¿A quién acudo?" (RF-01, RF-10), preguntas frecuentes (RF-02) y malla con ramos aprobados y créditos (RF-05, RF-06, RF-12). | Fase 4 |
+| **H6. Segundo bloque de funcionalidades** | 18-01 al 31-01-2027 | Guía de toma de ramos (RF-04) y requisitos no funcionales de prioridad Alta (celular, aviso no oficial, fecha de verificación, medición anónima). Si hay tiempo, los de prioridad Media: buscador, exportar progreso, prerrequisitos y formulario. | Fase 4 |
+| **H7. Pruebas y verificación** | 01-02 al 07-02-2027 | Pruebas en celulares y navegadores, medición de carga con Lighthouse, corrección de errores y verificación de toda la información con fuentes oficiales. | Fase 4 |
+| **H8. Publicación** | 08-02 al 12-02-2027 | Versión 1.0 en `main` y en GitHub Pages. Difusión con el centro de alumnos. | Fase 5 |
+| **H9. Medición de resultados** | Marzo de 2027 | Medición de las metas 1 y 2 con la encuesta de satisfacción y el conteo de visitas. | Fase 5 |
+
+**Días sin trabajo planificado:** 24 y 25 de diciembre, y 31 de diciembre y 1 de enero.
+
+### Si el tiempo no alcanza
+
+La fecha de publicación no se mueve; lo que se ajusta es el alcance.
+
+1. **Primero se recorta lo de prioridad Baja:** búsqueda por palabra clave (RF-03) y barra de porcentaje (RF-07).
+2. **Después, lo de prioridad Media:** prerrequisitos (RF-13), exportar el progreso (RF-11) y el formulario de comentarios (RF-08).
+3. **Lo de prioridad Alta no se recorta.** Si un hito de funcionalidades se atrasa más de una semana, se revisa el alcance en equipo antes de seguir.
+
+**Seguimiento:** cada lunes se revisa el avance respecto del hito en curso y se actualiza `docs/management/PROJECT_STATUS.md`.
+
 ## Riesgos
 
 Ordenados de mayor a menor gravedad.
