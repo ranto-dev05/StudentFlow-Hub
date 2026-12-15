@@ -81,17 +81,18 @@ Requisitos relacionados: RF-12 (créditos, prioridad Alta) y RF-13 (prerrequisit
 
 Que sea con colores que se puedan utilizar para una página y que tengan un despliegue bueno. No se usan los colores ni el logo oficiales de la UNAB, para no confundirla con un sitio oficial (riesgo 5).
 
-**Propuesta: dos paletas a elegir.** Ambas usan colores de Tailwind CSS y cumplen el contraste mínimo de accesibilidad (RNF-08).
+**Paleta elegida por el equipo.** Los tokens y los contrastes calculados están en la sección 3 de `docs/FORMA_DE_TRABAJO.md`.
 
-| Uso | Opción A: turquesa calmado | Opción B: índigo amigable |
+| Color | HEX | Uso |
 | --- | --- | --- |
-| Color principal (botones, títulos) | `#0F766E` | `#4F46E5` |
-| Acento (destacados, carrusel) | `#F59E0B` | `#F97316` |
-| Fondo | `#F8FAFC` | `#F8FAFC` |
-| Texto | `#1E293B` | `#1E293B` |
-| Ramo aprobado | `#16A34A` | `#16A34A` |
+| Cream | `#F2EEE9` | Fondo predominante |
+| Red | `#E85234` | Identidad, acentos y acciones |
+| Dark Blue | `#00408C` | Contraste, títulos y navegación selectiva |
+| Blue | `#96ADD6` | Elementos secundarios y gráficos |
+| Peach | `#F9B8AF` | Contenidos destacados |
+| Pink | `#F2D7D3` | Superficies y agrupaciones |
 
-> Pendiente: elegir una de las dos opciones.
+> Pendiente: definir los colores de estado de la malla (aprobado, disponible y bloqueado), que la paleta no incluye.
 
 **Propuesta de tipografía:** la fuente del sistema de cada teléfono (San Francisco en iPhone, Roboto en Android). No hay que descargarla, por lo que la página carga más rápido (RNF-11) y se ve natural en cada dispositivo.
 
