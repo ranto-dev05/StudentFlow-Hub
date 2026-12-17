@@ -124,10 +124,8 @@ Propuesta para lograrlo:
 Se deben mantener los secretos junto con la dirección IP del usuario y, lo más importante, evitar bugs.
 
 - **Secretos:** todo lo que está en una página web es visible para cualquiera, por lo que nunca se guardan contraseñas ni claves en el código (`.gitignore` bloquea los archivos `.env`).
-- **Dirección IP:** la plataforma no recopila ni guarda la IP de los estudiantes. La medición de visitas debe ser anónima y sin cookies (RNF-10).
+- **Dirección IP:** la plataforma no recopila ni guarda la IP de los estudiantes. La medición de visitas debe ser anónima y sin cookies (RNF-10, RNF-12).
 - **Bugs:** cada cambio se prueba en los anchos y navegadores indicados antes de pasar a `main`. El detalle irá en `docs/05-testing.md`.
-
-> Pendiente: agregar en `docs/02-requirements.md` un requisito no funcional sobre no recopilar la dirección IP.
 
 ## Referencias
 
