@@ -43,5 +43,6 @@ Cómo debe comportarse la plataforma.
 | RNF-09 | El contenido (preguntas frecuentes, contactos y malla) se guarda en archivos JSON separados del código, para que cualquier integrante pueda actualizarlo sin saber programar. | Alta |
 | RNF-10 | La medición de visitas no usa cookies ni rastreadores que identifiquen a los estudiantes; solo se cuentan visitas de forma anónima. | Alta |
 | RNF-11 | La página debe cargar en menos de 3 segundos en un celular con datos móviles (4G), medido con la herramienta Lighthouse de Chrome. | Media |
+| RNF-12 | La plataforma no recopila ni guarda la dirección IP de los estudiantes. | Alta |
 
 > Documento pendiente de elaboración.
