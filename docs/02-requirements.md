@@ -18,11 +18,13 @@ Lo que el estudiante puede hacer en la plataforma.
 | RF-06 | El estudiante puede marcar los ramos aprobados. | Alta |
 | RF-07 | El estudiante puede tener una barra de porcentaje según lo completado. | Baja |
 | RF-08 | El estudiante puede dejar comentarios sobre su experiencia con la página mediante un formulario externo enlazado. | Media |
-| RF-09 | El estudiante puede acceder a las redes sociales oficiales y equipos estudiantiles (comunidad estudiantil). | Pendiente |
+| RF-09 | El estudiante puede acceder a las redes sociales oficiales y equipos estudiantiles (comunidad estudiantil). | Baja |
 | RF-10 | El estudiante puede consultar una sección "¿A quién acudo?", que indica a qué contacto dirigirse según su situación (por ejemplo: problemas con la toma de ramos, dudas sobre becas o apoyo emocional). | Alta |
 | RF-11 | El estudiante puede exportar su progreso de la malla a un archivo e importarlo en otro dispositivo o navegador. | Media |
+| RF-12 | El estudiante puede ver los créditos de cada ramo, el total de cada semestre y los créditos aprobados sobre el total de la carrera. | Alta |
+| RF-13 | El estudiante puede ver con qué ramos va ligado cada ramo (prerrequisitos): cuáles lo habilitan, cuáles se desbloquean al aprobarlo y cuáles aún no puede tomar. | Media |
 
-> Pendiente: confirmar si la comunidad estudiantil (RF-09) forma parte del MVP.
+> La comunidad estudiantil (RF-09) queda fuera del MVP: se retoma en una versión posterior.
 
 ## Requisitos no funcionales
 
@@ -41,5 +43,6 @@ Cómo debe comportarse la plataforma.
 | RNF-09 | El contenido (preguntas frecuentes, contactos y malla) se guarda en archivos JSON separados del código, para que cualquier integrante pueda actualizarlo sin saber programar. | Alta |
 | RNF-10 | La medición de visitas no usa cookies ni rastreadores que identifiquen a los estudiantes; solo se cuentan visitas de forma anónima. | Alta |
 | RNF-11 | La página debe cargar en menos de 3 segundos en un celular con datos móviles (4G), medido con la herramienta Lighthouse de Chrome. | Media |
+| RNF-12 | La plataforma no recopila ni guarda la dirección IP de los estudiantes. | Alta |
 
 > Documento pendiente de elaboración.
