@@ -32,13 +32,12 @@ Estudiantes nuevos de Ingeniería en Computación e Informática de la UNAB, en 
 - **Contactos de apoyo:** correos institucionales de las directoras de carrera y datos del centro de alumnos.
 - **Malla curricular interactiva:** permite marcar los ramos aprobados a medida que se avanza.
 
-> Pendiente: confirmar si la sección **Comunidad estudiantil** (redes sociales oficiales y equipos estudiantiles), incluida en el README, forma parte del MVP.
-
 ### No incluye
 
 - Cuentas de usuario, inicio de sesión ni contraseñas.
 - Servidor o base de datos: el progreso de la malla se guarda solo en el navegador de cada estudiante y no se sincroniza entre dispositivos.
 - Otras carreras de la UNAB, por ahora.
+- Comunidad estudiantil (redes sociales oficiales y equipos estudiantiles) y carrusel de eventos, por ahora.
 - Reemplazar los canales oficiales de la universidad: la plataforma los complementa.
 
 ## Restricciones y principios

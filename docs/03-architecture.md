@@ -113,7 +113,7 @@ La plataforma estará organizada en módulos independientes, evitando dependenci
 | Guía de toma de ramos | Información sobre el proceso de inscripción de asignaturas, paso a paso y con imágenes. | RF-04 |
 | Malla curricular interactiva | Visualización de asignaturas por semestre, registro de ramos aprobados, visualización del avance y de los créditos, y relaciones de prerrequisitos. | RF-05, RF-06, RF-07, RF-11, RF-12, RF-13 |
 | Comentarios | Enlace al formulario externo de retroalimentación. | RF-08 |
-| Comunidad estudiantil | Acceso a redes sociales oficiales y equipos estudiantiles. **Pendiente de decisión (Issue #6).** | RF-09 |
+| Comunidad estudiantil | Acceso a redes sociales oficiales y equipos estudiantiles. **Fuera del MVP.** | RF-09 |
 
 Los créditos y los prerrequisitos de cada ramo se guardan en el archivo JSON de la malla, obtenidos de la malla oficial de la carrera. Las relaciones de prerrequisitos tienen prioridad Media: si el plazo no alcanza, pasan a la siguiente versión.
 

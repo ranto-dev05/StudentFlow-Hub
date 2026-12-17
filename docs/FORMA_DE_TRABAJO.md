@@ -25,6 +25,8 @@ Esta sección permite retomar el proyecto sin releer toda la documentación. Si 
 | Pantallas, mapa del sitio y tono | `docs/04-design.md` |
 | Cómo y cuándo se prueba | `docs/05-testing.md` |
 | Estado actual y próximo paso | `docs/management/PROJECT_STATUS.md` |
+| Orden y estado de los cambios | `docs/management/BACKLOG.md` |
+| Detalle de cada cambio | `docs/cambios/` |
 | Proceso de trabajo e incrementos (SF) | Este documento |
 
 ### 0.3 Qué leer según la tarea
@@ -46,8 +48,6 @@ No asumir una respuesta: si la tarea depende de una de estas, preguntar. Al reso
 | # | Decisión | Afecta a |
 |---|---|---|
 | 2 | Tipografía: Space Grotesk y DM Sans, o la fuente del sistema que propone `04-design.md` por velocidad de carga (RNF-11) | SF-002 |
-| 3 | Carrusel: está en `04-design.md`, pero no tiene requisito | SF-004 |
-| 4 | Comunidad estudiantil, RF-09 (Issue #6) | SF-005 |
 | 5 | Contactos y guías quedan en SF-006. Falta confirmar que ahí se incluyen "¿A quién acudo?" (RF-10) y la guía de toma de ramos (RF-04), ambas de prioridad Alta | SF-006 |
 | 6 | Publicar la página vacía en GitHub Pages en H4, como indica el cronograma, o recién en SF-008 | SF-001, SF-008 |
 | 7 | Beneficios: está en SF-006, pero no tiene requisito en `02-requirements.md` | SF-006 |
@@ -161,6 +161,7 @@ StudentFlow-Hub/
 ├── docs/
 │   ├── 00-project-context.md … 07-maintenance.md
 │   ├── FORMA_DE_TRABAJO.md
+│   ├── cambios/
 │   ├── decisions/
 │   ├── design/
 │   │   ├── DESIGN_OVERVIEW.md
@@ -218,6 +219,10 @@ Antes de terminar, proponer la actualización de `PROJECT_STATUS.md` con este fo
 Planificar → analizar → diseñar → revisar → implementar → visualizar → validar → documentar → integrar.
 
 Trabajar una tarea a la vez. Construir componentes de forma deliberada, explicando los cambios importantes y permitiendo al equipo editar manualmente el código y el diseño. Mantener el servidor local disponible cuando sea posible. No generar automáticamente toda la página ni avanzar al incremento siguiente sin revisión humana.
+
+### Registro de cada cambio
+
+Cada incremento se documenta en su carpeta de `docs/cambios/`: propuesta antes de empezar, tareas al aprobarla y verificación con resultados reales al terminar. Las plantillas están en `docs/cambios/README.md`.
 
 ### Desarrollo visual manual
 
