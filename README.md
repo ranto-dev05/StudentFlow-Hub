@@ -6,7 +6,7 @@ Plataforma web creada por estudiantes para orientar a quienes ingresan a Ingenie
 
 | Dato | Valor |
 | --- | --- |
-| Estado | Documentación (hito H1), todavía sin código |
+| Estado | Encuesta de validación (hito H2), todavía sin código |
 | Publicación | 12-02-2027, en GitHub Pages |
 | Stack | HTML5, TypeScript, Tailwind CSS y Vite |
 | Datos | Contenido en JSON; el avance de la malla queda solo en el navegador |
