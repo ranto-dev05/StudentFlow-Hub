@@ -2,7 +2,7 @@
 
 Estado actual y próximo paso. Se actualiza cada lunes y al cerrar cada sesión de trabajo, reemplazando el estado anterior (el historial queda en Git).
 
-**Actualizado:** 15-12-2026 · **Hito:** H1, documentación cerrada (15-12 al 19-12-2026) · **Incremento:** ninguno iniciado · **Rama:** `docs/cierre-h1`
+**Actualizado:** 17-12-2026 · **Hito:** H1, documentación cerrada (15-12 al 19-12-2026) · **Incremento:** ninguno iniciado · **Rama:** `docs/estructura-cambios`
 
 ## Resumen
 
@@ -23,10 +23,10 @@ El proyecto está en la etapa de documentación. Todavía no hay código: `src/`
 ## Pendiente para cerrar H1
 
 - [x] Integrar `05-testing.md` y la forma de trabajo en `develop`.
-- [ ] Decidir si la comunidad estudiantil (RF-09) forma parte del MVP (Issue #6).
-- [ ] Revisar las prioridades de los requisitos (Issue #7).
+- [x] Decidir si la comunidad estudiantil (RF-09) forma parte del MVP: no entra (Issue #6).
+- [x] Revisar las prioridades de los requisitos: se mantienen (Issue #7).
 - [x] Elegir la paleta (sección 3 de `docs/FORMA_DE_TRABAJO.md`).
-- [ ] Decidir si el carrusel entra en el MVP.
+- [x] Decidir si el carrusel entra en el MVP: no entra, queda documentado en `docs/cambios/carrusel/`.
 - [x] Agregar el requisito no funcional sobre no recopilar la dirección IP (RNF-12).
 - [ ] Llevar la primera versión de la documentación a `main`.
 
@@ -34,15 +34,15 @@ Las demás decisiones abiertas están en la sección 0.4 de `docs/FORMA_DE_TRABA
 
 ## Bloqueos y preguntas para el equipo
 
-- **Encuesta de validación (H2):** debe abrirse el 16-12-2026. El repositorio tiene las preguntas, pero no registra si el formulario ya está creado.
+- **Encuesta de validación (H2):** está abierta, sin respuestas al 17-12-2026. Cierra el 23-12-2026 y necesita al menos 20.
 - **DGDE:** falta verificar su nombre oficial y sus funciones.
 - **Equipo:** faltan los integrantes y sus roles.
-- **Licencia:** el README dice que está pendiente, pero el repositorio ya tiene un archivo `LICENSE` (MIT). Falta confirmarla.
-- **Mesa de Estudiante de Apoyo:** el README la nombra, pero no está en los requisitos. Falta confirmar su nombre oficial.
+- **Licencia:** el repositorio tiene un archivo `LICENSE` (MIT). Falta que el equipo lo confirme.
+- **Mesa de Estudiante de Apoyo:** falta confirmar su nombre oficial y si se agrega a los contactos (RF-01).
 
 ## Próximo paso
 
-Confirmar que la encuesta de validación esté lista para abrirse el 16-12-2026.
+Difundir la encuesta de validación entre estudiantes de segundo y tercer año.
 
 ## Próximos hitos
 

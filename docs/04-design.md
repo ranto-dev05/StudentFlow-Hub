@@ -11,37 +11,24 @@ Diseño de la interfaz y de la experiencia de usuario.
 
 ## Mapa del sitio
 
-Una sola página con secciones, que se recorre de arriba hacia abajo. Se deben mantener siempre las preguntas después del carrusel.
+Una sola página con secciones, que se recorre de arriba hacia abajo.
 
 1. **Encabezado:** nombre de la plataforma, menú y buscador por palabras clave.
 2. **Contactos esenciales y "¿A quién acudo?":** en el primer recuadro, para que nunca olviden quiénes son sus contactos (RF-01, RF-10).
-3. **Carrusel:** eventos, talleres e información importante de la universidad.
-4. **Preguntas frecuentes** (RF-02, RF-03).
-5. **Guía de toma de ramos** (RF-04).
-6. **Malla curricular interactiva** (RF-05 a RF-07, RF-11).
-7. **Comunidad estudiantil:** pendiente de decisión (Issue #6).
-8. **Pie de página:** aviso de iniciativa estudiantil no oficial (RNF-05), enlace al formulario de comentarios (RF-08) y fecha de la última verificación (RNF-04).
+3. **Preguntas frecuentes** (RF-02, RF-03).
+4. **Guía de toma de ramos** (RF-04).
+5. **Malla curricular interactiva** (RF-05 a RF-07, RF-11).
+6. **Pie de página:** aviso de iniciativa estudiantil no oficial (RNF-05), enlace al formulario de comentarios (RF-08) y fecha de la última verificación (RNF-04).
 
-> Propuesta: el orden de las secciones 5 a 7 puede ajustarse según los resultados de la encuesta de validación (los temas más difíciles de encontrar van primero).
+> Propuesta: el orden de las secciones 4 y 5 puede ajustarse según los resultados de la encuesta de validación (los temas más difíciles de encontrar van primero).
+
+El carrusel y la comunidad estudiantil quedan para después del MVP. La idea del carrusel está en [su propuesta](cambios/carrusel/propuesta.md).
 
 ## Pantallas principales
 
 ### Buscador
 
 Debe tener un método de búsqueda por palabras clave. Se ubica en el encabezado, para que esté siempre a mano, y busca en las preguntas frecuentes, los contactos y la guía de toma de ramos.
-
-### Carrusel
-
-Tengo pensado hacer un mini carrusel en la parte del centro para colocar eventos, talleres o información importante de la universidad, pero que esté más ambientado a lo que es el alumnado.
-
-Propuesta para que el carrusel sea cómodo y accesible:
-
-- **Máximo cinco tarjetas**, cada una con título, fecha, una frase y un enlace a la fuente oficial.
-- **Sin avance automático:** el estudiante pasa las tarjetas con flechas o deslizando el dedo. Los carruseles que avanzan solos impiden leer con calma y dificultan la accesibilidad.
-- **Indicadores de posición** (puntos) para saber cuántas tarjetas hay.
-- **Contenido en un archivo JSON** (RNF-09), con fecha de término en cada tarjeta, para que los eventos pasados desaparezcan solos.
-
-> Pendiente: el README dejaba los eventos para versiones futuras. Si el carrusel entra en el MVP, hay que agregarlo como requisito en `docs/02-requirements.md`.
 
 ### Contactos y "¿A quién acudo?"
 
