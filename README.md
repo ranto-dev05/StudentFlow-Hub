@@ -12,12 +12,24 @@ Plataforma web creada por estudiantes para orientar a quienes ingresan a Ingenie
 | Datos | Contenido en JSON; el avance de la malla queda solo en el navegador |
 | Licencia | [MIT](LICENSE), por confirmar con el equipo |
 
-## Qué incluye la primera versión
+## Por qué existe
 
-- **Contactos y "¿A quién acudo?"**
-- **Preguntas frecuentes**
-- **Guía de toma de ramos**
-- **Malla curricular interactiva**, con ramos aprobados y créditos
+Al entrar a la universidad, la información necesaria está repartida entre el sitio de la UNAB, Instagram y grupos de mensajería, y cuesta saber qué canal corresponde a cada tema. Además, muchos estudiantes nuevos no preguntan por vergüenza o porque no saben a quién acudir.
+
+StudentFlow-Hub reúne esa información y enlaza siempre a la fuente oficial. Complementa los canales de la universidad, no los reemplaza.
+
+## Qué puede hacer un estudiante
+
+| Sección | Para qué sirve |
+| --- | --- |
+| Contactos y "¿A quién acudo?" | Saber a quién escribir según su situación: toma de ramos, becas o apoyo emocional. |
+| Preguntas frecuentes | Resolver las dudas habituales del primer año, ordenadas por tema. |
+| Guía de toma de ramos | Inscribir asignaturas paso a paso, con imágenes. |
+| Malla curricular | Marcar los ramos aprobados y ver sus créditos y su avance en la carrera. |
+
+No necesita crear una cuenta. Su avance se guarda solo en su navegador. Cada sección muestra su fuente oficial y la fecha de su última verificación.
+
+Más detalle en el [contexto del proyecto](docs/00-project-context.md).
 
 ## Inicio rápido
 
