@@ -38,7 +38,7 @@ Además de esta sección y `PROJECT_STATUS.md`, leer solo lo necesario:
 | Interfaz o estilos | Sección 3 y `04-design.md` |
 | Funcionalidad | Sus RF y RNF, su pantalla en `04-design.md` y su lista de verificación en `05-testing.md` |
 | Datos (JSON) | RNF-03, RNF-04, RNF-09 y sección 2.4 de `05-testing.md` |
-| Configuración o arquitectura | Sección 4 y secciones 1 a 7 de `03-architecture.md` (el anexo es contenido por reubicar) |
+| Configuración o arquitectura | Sección 4 y `03-architecture.md` |
 | Documentación | El documento que se edita, conservando las palabras de quien lo escribió |
 
 ### 0.4 Decisiones por resolver
