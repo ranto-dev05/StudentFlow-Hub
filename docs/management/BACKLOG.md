@@ -14,7 +14,7 @@ Cambios del proyecto en orden de trabajo. El detalle de cada uno va en su carpet
 | SF-004 | Inicio y bienvenida | RNF-01 | Pendiente |
 | SF-005 | Categorías y accesos rápidos | RNF-01 | Pendiente |
 | SF-006 | Contactos, preguntas frecuentes y guías | RF-01 a RF-04, RF-10 | Pendiente |
-| SF-007 | Malla curricular | RF-05 a RF-07, RF-11 a RF-13 | Pendiente |
+| SF-007 | Malla curricular; incluye [cambios en la malla (#35)](../cambios/35-cambios-en-la-malla/propuesta.md), Propuesto | RF-05 a RF-07, RF-11 a RF-13 | Pendiente |
 | SF-008 | Pruebas y publicación | Todos los de prioridad Alta | Pendiente |
 
 **Estados:** Pendiente → Propuesto → Aprobado → En curso → Listo.
