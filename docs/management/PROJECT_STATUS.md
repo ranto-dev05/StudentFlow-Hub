@@ -2,11 +2,13 @@
 
 Estado actual y próximo paso. Se actualiza cada lunes y al cerrar cada sesión de trabajo, reemplazando el estado anterior (el historial queda en Git).
 
-**Actualizado:** 17-12-2026 · **Hito:** H2, encuesta de validación (16-12 al 23-12-2026) · **Incremento:** SF-001 propuesto, sin iniciar · **Rama:** `docs/estado-h1`
+**Actualizado:** 23-12-2026 · **Hito:** H2, encuesta de validación (extendida hasta el 06-01-2027) · **Incremento:** SF-001 propuesto, sin iniciar · **Rama:** `docs/33-plan-encuesta`
 
 ## Resumen
 
 El hito H1 se cerró el 17-12-2026: la primera versión de la documentación está en `main` (Pull Request #20). Todavía no hay código: `src/`, `public/`, `scripts/` y `tests/` están vacías y no existe `package.json`.
+
+Desde entonces, `develop` sumó la metodología MC4D, `AGENTS.md`, la licencia y la propuesta del Issue #35. Llevarlos a `main` se sigue en el Issue #38.
 
 ## Hecho
 
@@ -24,8 +26,9 @@ El hito H1 se cerró el 17-12-2026: la primera versión de la documentación est
 
 ## Pendiente
 
-- [ ] Reunir al menos 20 respuestas de la encuesta antes del 23-12-2026 (H2).
-- [ ] Revisar los resultados y ajustar las prioridades (H3).
+- [ ] Difundir la encuesta (#31) y reunir al menos 20 respuestas antes del 06-01-2027 (H2).
+- [ ] Hacer entrevistas cortas a 5 u 8 estudiantes de segundo y tercer año, sin datos personales (H2).
+- [ ] Revisar los resultados y ajustar las prioridades (H3, 07-01 al 08-01-2027).
 - [ ] Aprobar la propuesta de SF-001, en `docs/cambios/SF-001-fundamentos/` (antes de H4).
 - [ ] Reunir los datos oficiales de la malla, los contactos y las preguntas frecuentes (H4).
 
@@ -33,20 +36,21 @@ Las decisiones abiertas están en la sección 0.4 de `docs/FORMA_DE_TRABAJO.md`.
 
 ## Bloqueos y preguntas para el equipo
 
-- **Encuesta de validación:** está abierta, sin respuestas al 17-12-2026.
+- **Encuesta de validación:** cerró el 23-12-2026 sin respuestas. Se extendió hasta el 06-01-2027, con difusión y entrevistas (plan en `docs/01-planning.md`, Issue #33).
 - **DGDE:** falta verificar su nombre oficial y sus funciones.
 - **Equipo:** faltan los integrantes y sus roles.
 - **Mesa de Estudiante de Apoyo:** falta confirmar su nombre oficial y si se agrega a los contactos (RF-01).
 
 ## Próximo paso
 
-Difundir la encuesta de validación entre estudiantes de segundo y tercer año.
+Difundir la encuesta extendida (#31) y coordinar las entrevistas con estudiantes de segundo y tercer año.
 
 ## Próximos hitos
 
 | Hito | Fechas |
 | --- | --- |
-| H3. Resultados de la encuesta | 26-12 al 28-12-2026 |
+| H2. Cierre de la encuesta extendida | 06-01-2027 |
 | H4. Proyecto configurado y datos listos (incluye SF-001) | 28-12-2026 al 04-01-2027 |
+| H3. Resultados de la encuesta | 07-01 al 08-01-2027 |
 | H5. Primer bloque de funcionalidades | 04-01 al 17-01-2027 |
 | H8. Publicación | 08-02 al 12-02-2027 |
