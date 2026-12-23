@@ -14,11 +14,22 @@ Todavía no hay código. Antes de diseñar, el equipo necesita una página míni
 
 Navegación, buscador, malla ni identidad visual. Eso llega desde SF-002.
 
-## Cómo se sabe que está listo
+## Escenarios
 
-- `npm run dev` abre la página sin errores.
-- `npm run build` compila sin errores.
-- La página se ve en un computador y en un celular.
+### Escenario: levantar la página en local
+- **Dado** un computador con Node.js LTS y el repositorio clonado
+- **Cuando** se ejecutan `npm install` y `npm run dev`
+- **Entonces** la página abre en `http://localhost:5173` y la consola no muestra errores
+
+### Escenario: compilar la versión para publicar
+- **Dado** el proyecto configurado
+- **Cuando** se ejecuta `npm run build`
+- **Entonces** la compilación termina sin errores y genera la carpeta `dist/`
+
+### Escenario: ver la página en distintos tamaños (RNF-01)
+- **Dado** la página levantada
+- **Cuando** se abre en un computador y en un celular de 360 px de ancho
+- **Entonces** el texto se lee completo, sin desplazamiento horizontal
 
 ## Dudas abiertas
 

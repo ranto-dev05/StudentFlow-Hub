@@ -28,12 +28,14 @@ Verificar el estado real con `git status` y los Issues abiertos; no confiar solo
 
 ## Flujo de un cambio
 
+El proyecto sigue **MC4D** (MVP + C4 + SDD), definido en la sección 2 de `docs/FORMA_DE_TRABAJO.md`.
+
 | Paso | Acción | Skill |
 | --- | --- | --- |
-| 1 | Crear la carpeta del cambio y su propuesta | `/nuevo-cambio` |
+| 1 | Crear la carpeta del cambio y su propuesta con escenarios | `/nuevo-cambio` |
 | 2 | Esperar la aprobación del equipo | — |
 | 3 | Implementar solo lo aprobado, en una rama desde `develop` | — |
-| 4 | Probar y registrar resultados reales | `/verificar-pagina` |
+| 4 | Verificar cada escenario y registrar resultados reales | `/verificar-pagina` |
 | 5 | Abrir un Pull Request hacia `develop` con `Closes #N` | — |
 | 6 | Actualizar el estado del proyecto | `/cerrar-sesion` |
 

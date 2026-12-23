@@ -21,7 +21,7 @@ Esta sección permite retomar el proyecto sin releer toda la documentación. Si 
 | Alcance, restricciones y glosario | `docs/00-project-context.md` |
 | Fechas, hitos (H0 a H9), metas y riesgos | `docs/01-planning.md` |
 | Qué se construye y su prioridad (RF y RNF) | `docs/02-requirements.md` |
-| Arquitectura C4 | `docs/03-architecture.md` |
+| Arquitectura (C4, niveles 1 y 2) | `docs/03-architecture.md` |
 | Pantallas, mapa del sitio y tono | `docs/04-design.md` |
 | Cómo y cuándo se prueba | `docs/05-testing.md` |
 | Estado actual y próximo paso | `docs/management/PROJECT_STATUS.md` |
@@ -58,15 +58,19 @@ Construir una plataforma tecnológica estudiantil que centralice información, r
 
 El proyecto deberá mantener un equilibrio entre ingeniería de software, creatividad humana, experiencia estudiantil y asistencia mediante inteligencia artificial. Las decisiones visuales, funcionales y arquitectónicas importantes permanecerán bajo supervisión humana.
 
-## 2. Metodología
+## 2. Metodología: MC4D
 
-- **SDLC:** planificación, análisis, diseño, implementación, pruebas, despliegue y mantenimiento de manera iterativa.
-- **MVP:** priorizar las necesidades esenciales del alumnado.
-- **C4 Model:** documentar la arquitectura del software, diferenciando contexto, contenedores y componentes.
-- **Kanban:** organizar tareas pequeñas y verificables.
-- **Documentation-Driven Development y Context Engineering:** conservar requisitos, decisiones y avances en el repositorio.
-- **Human-Centered Design y Human-in-the-Loop:** mantener el criterio humano y la experiencia estudiantil como fundamento de las decisiones.
-- **AI-Assisted Development:** utilizar la IA como colaboradora, no como sustituto de la dirección creativa o técnica.
+El proyecto sigue **MC4D**, un método propio que junta lo más importante de tres enfoques:
+
+| Pilar | Responde | Dónde vive |
+|---|---|---|
+| **M: MVP** | ¿Qué se construye y en qué orden? | `02-requirements.md` y `BACKLOG.md`. Solo lo de prioridad Alta es compromiso para febrero. |
+| **C4: niveles 1 y 2** | ¿Cómo encaja en el sistema? | `03-architecture.md`. Los niveles 3 y 4 solo si un módulo lo justifica. |
+| **D: SDD (Spec-Driven Development)** | ¿Qué hay que hacer y cuándo está listo? | `docs/cambios/`: cada cambio se especifica con escenarios antes de programar. |
+
+**Ciclo de cada cambio:** priorizar (M) → ubicar en la arquitectura (C4) → especificar con escenarios (D) → implementar → verificar contra los escenarios → actualizar la documentación.
+
+**Prácticas de apoyo:** Kanban para organizar tareas pequeñas; Human-in-the-Loop y Human-Centered Design para que el criterio humano y la experiencia estudiantil guíen las decisiones; y la IA como colaboradora, no como sustituto de la dirección creativa o técnica.
 
 Estas metodologías deberán facilitar el desarrollo y no convertirse en una barrera para comenzar a implementar.
 
@@ -216,13 +220,13 @@ Antes de terminar, proponer la actualización de `PROJECT_STATUS.md` con este fo
 
 ## 6. Ciclo de implementación
 
-Planificar → analizar → diseñar → revisar → implementar → visualizar → validar → documentar → integrar.
+Sigue el ciclo MC4D de la sección 2: priorizar → ubicar → especificar → implementar → verificar → actualizar, y luego integrar por Pull Request.
 
 Trabajar una tarea a la vez. Construir componentes de forma deliberada, explicando los cambios importantes y permitiendo al equipo editar manualmente el código y el diseño. Mantener el servidor local disponible cuando sea posible. No generar automáticamente toda la página ni avanzar al incremento siguiente sin revisión humana.
 
 ### Registro de cada cambio
 
-Cada incremento se documenta en su carpeta de `docs/cambios/`: propuesta antes de empezar, tareas al aprobarla y verificación con resultados reales al terminar. Las plantillas están en `docs/cambios/README.md`.
+Cada incremento se documenta en su carpeta de `docs/cambios/`: propuesta con escenarios antes de empezar, tareas al aprobarla y verificación de cada escenario con resultados reales al terminar. Las plantillas están en `docs/cambios/README.md`.
 
 ### Desarrollo visual manual
 
