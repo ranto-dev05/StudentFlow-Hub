@@ -14,7 +14,7 @@ Cambios del proyecto en orden de trabajo. El detalle de cada uno va en su carpet
 | SF-004 | Inicio y bienvenida | RNF-01 | Pendiente |
 | SF-005 | Categorías y accesos rápidos | RNF-01 | Pendiente |
 | SF-006 | Contactos, preguntas frecuentes y guías | RF-01 a RF-04, RF-10 | Pendiente |
-| SF-007 | Malla curricular; incluye [cambios en la malla (#35)](../cambios/35-cambios-en-la-malla/propuesta.md), Propuesto | RF-05 a RF-07, RF-11 a RF-13 | Pendiente |
+| SF-007 | Malla curricular; incluye [cambios en la malla (#35)](../cambios/35-cambios-en-la-malla/propuesta.md), Propuesto | RF-05 a RF-07, RF-12 | Pendiente |
 | SF-008 | Pruebas y publicación | Todos los de prioridad Alta | Pendiente |
 
 **Estados:** Pendiente → Propuesto → Aprobado → En curso → Listo.
@@ -25,3 +25,5 @@ Cambios del proyecto en orden de trabajo. El detalle de cada uno va en su carpet
 | --- | --- |
 | [Carrusel](../cambios/carrusel/propuesta.md) | No entra en la primera versión; la idea queda documentada |
 | Comunidad estudiantil (RF-09) | La prioridad es que lo esencial funcione en febrero |
+| Exportar e importar el progreso (RF-11) y prerrequisitos (RF-13) | Una sola persona desarrolla el proyecto (23-12-2026) |
+| Revisión automática mensual de la malla ([#35](../cambios/35-cambios-en-la-malla/propuesta.md)) | Mientras tanto, la responsable del proyecto vigila la malla oficial |

@@ -93,8 +93,8 @@ Cada caso indica la acción que se hace y el resultado esperado.
 - [ ] Al tocar un ramo, queda marcado como aprobado y tachado (RF-06).
 - [ ] La barra de avance y los créditos aprobados se actualizan al marcar o desmarcar (RF-07, RF-12).
 - [ ] Al recargar la página, los ramos marcados se mantienen (RNF-06).
-- [ ] Al exportar el progreso e importarlo en otro navegador, se recupera igual (RF-11).
-- [ ] Al tocar un ramo, se resaltan sus prerrequisitos y los ramos que desbloquea (RF-13).
+- [ ] Al exportar el progreso e importarlo en otro navegador, se recupera igual (RF-11). *Después del MVP.*
+- [ ] Al tocar un ramo, se resaltan sus prerrequisitos y los ramos que desbloquea (RF-13). *Después del MVP.*
 
 ### General
 

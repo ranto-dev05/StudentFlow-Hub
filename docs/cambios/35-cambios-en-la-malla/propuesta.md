@@ -11,8 +11,8 @@ El progreso de cada estudiante se guarda en su navegador (RNF-06). Si la univers
 - Cada ramo se identifica con un código estable, no con su nombre.
 - `malla.json` incluye la versión de la malla y la fecha de verificación.
 - Si el progreso guardado no coincide con la malla actual, la página conserva lo que coincide y avisa al estudiante, sin borrar nada en silencio.
-- Una persona principal se mantiene al tanto de los cambios en la página oficial.
-- Una revisión automática mensual (GitHub Actions) compara el PDF oficial con la última versión revisada y abre un Issue si cambió.
+- La persona responsable del proyecto se mantiene al tanto de los cambios en la página oficial.
+- Después del MVP: una revisión automática mensual (GitHub Actions) compara el PDF oficial con la última versión revisada y abre un Issue si cambió.
 
 ## Qué no incluye
 
@@ -20,6 +20,7 @@ El progreso de cada estudiante se guarda en su navegador (RNF-06). Si la univers
 - Equivalencias entre ramos de una malla antigua y una nueva.
 - Sincronizar el progreso entre dispositivos.
 - Detectar cambios fuera del PDF oficial (otra página u otra dirección del archivo).
+- En el MVP, la revisión automática mensual y la importación del progreso (RF-11) salieron el 23-12-2026. Sus escenarios quedan escritos para cuando se sumen.
 
 ## Escenarios
 
@@ -38,7 +39,7 @@ El progreso de cada estudiante se guarda en su navegador (RNF-06). Si la univers
 - **Cuando** el estudiante abre la malla
 - **Entonces** los ramos que coinciden siguen marcados, ve un aviso de que la malla cambió, y el progreso guardado no se borra
 
-### Escenario: importar progreso de otra versión de la malla (RF-11)
+### Escenario: importar progreso de otra versión de la malla (RF-11, después del MVP)
 - **Dado** un archivo de progreso exportado con una versión anterior de la malla
 - **Cuando** el estudiante lo importa
 - **Entonces** pasa lo mismo que en el escenario anterior: se conserva lo que coincide y aparece el aviso
@@ -66,7 +67,5 @@ El progreso de cada estudiante se guarda en su navegador (RNF-06). Si la univers
 ## Dudas abiertas
 
 - ¿Qué código usa cada ramo? El PDF oficial no los trae (#26).
-- ¿Quién es la persona principal? Se define con el mantenimiento (#32).
 - ¿Los ramos que ya no existen se quedan guardados para siempre, o el estudiante puede descartarlos desde el aviso?
-- ¿La revisión mensual entra en el MVP o se activa después de publicar?
 - ¿Dónde se guarda la huella de la última versión revisada del PDF?
