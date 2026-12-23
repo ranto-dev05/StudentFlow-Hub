@@ -53,7 +53,7 @@ flowchart TB
         L[("LocalStorage<br/>progreso de la malla")]
     end
 
-    X["Archivo de respaldo<br/>del estudiante"]
+    X["Archivo de respaldo<br/>del estudiante<br/>(después del MVP)"]
 
     A -->|"se descarga"| W
     J -->|"se lee"| W
@@ -67,7 +67,7 @@ flowchart TB
 2. La aplicación lee los archivos JSON y muestra cada sección. Si un archivo no carga, muestra un mensaje de respaldo (RNF-07).
 3. Si el estudiante ya había marcado ramos, recupera su progreso desde LocalStorage.
 4. Cada ramo marcado o desmarcado se guarda de inmediato en LocalStorage (RNF-06).
-5. Para cambiar de dispositivo, el estudiante exporta su progreso a un archivo y lo importa en el otro (RF-11).
+5. Para cambiar de dispositivo, el estudiante exporta su progreso a un archivo y lo importa en el otro (RF-11, después del MVP).
 
 El progreso nunca se envía a un servidor.
 
@@ -108,7 +108,7 @@ Una sola página que se recorre de arriba hacia abajo. El diseño de cada secci�
   #contactos        Contactos esenciales y "¿A quién acudo?" (RF-01, RF-10)
   #preguntas        Preguntas frecuentes por tema (RF-02)
   #toma-de-ramos    Guía paso a paso con imágenes (RF-04)
-  #malla            Malla, créditos y avance (RF-05 a RF-07, RF-11 a RF-13)
+  #malla            Malla, créditos y avance (RF-05 a RF-07, RF-12)
   pie               Aviso no oficial, comentarios y fecha de verificación (RNF-04, RNF-05, RF-08)
 ```
 
@@ -118,7 +118,7 @@ Ningún dato universitario se inventa: si falta, queda como pendiente.
 
 | Contenido | Archivo | Fuente oficial | Estado |
 | --- | --- | --- | --- |
-| Malla, créditos y prerrequisitos | `public/data/malla.json` | Malla oficial de la carrera | Pendiente |
+| Malla y créditos (prerrequisitos, después del MVP) | `public/data/malla.json` | Malla oficial de la carrera | Pendiente |
 | Contactos | `public/data/contactos.json` | Directoras de carrera y DGDE | Pendiente |
 | Preguntas frecuentes | `public/data/preguntas.json` | Sitios oficiales de la UNAB; la encuesta sugiere los temas | Pendiente |
 | Guía de toma de ramos | `public/data/toma-de-ramos.json` e imágenes en `public/images/` | Proceso oficial de inscripción | Pendiente |
@@ -133,7 +133,7 @@ Cada registro incluye el enlace a su fuente y la fecha de verificación (RNF-03,
 | Contenido en JSON | Se actualiza sin tocar el código. | RNF-09, riesgos 1 y 8 |
 | JSON en `public/data/` | Se pueden corregir datos sin recompilar, y la página puede avisar si un archivo no carga. Propuesta, se confirma en SF-001. | RNF-07 |
 | Progreso en LocalStorage | Guarda el avance sin servidor ni datos personales. | RNF-02, RNF-06 |
-| Exportar e importar el progreso | Compensa la falta de sincronización. | RF-11, riesgo 6 |
+| Exportar e importar el progreso | Compensa la falta de sincronización. Después del MVP. | RF-11, riesgo 6 |
 | Sin framework frontend | El alcance no lo requiere y reduce lo que hay que aprender. | — |
 | Formulario y medición externos | Comentarios y visitas sin servidor propio ni cookies. | RF-08, RNF-10 |
 
@@ -143,6 +143,7 @@ Las decisiones que necesiten más detalle se registran como ADR en `docs/decisio
 
 - Cuentas, inicio de sesión y sincronización entre dispositivos.
 - Servidor, base de datos o API propia.
+- Exportar e importar el progreso (RF-11) y prerrequisitos (RF-13).
 - Comunidad estudiantil (RF-09) y carrusel de eventos ([propuesta](cambios/carrusel/propuesta.md)).
 - Otras carreras y sedes.
 - Integraciones institucionales y asistentes inteligentes.

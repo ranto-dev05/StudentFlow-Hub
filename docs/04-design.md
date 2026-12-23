@@ -17,7 +17,7 @@ Una sola página con secciones, que se recorre de arriba hacia abajo.
 2. **Contactos esenciales y "¿A quién acudo?":** en el primer recuadro, para que nunca olviden quiénes son sus contactos (RF-01, RF-10).
 3. **Preguntas frecuentes** (RF-02, RF-03).
 4. **Guía de toma de ramos** (RF-04).
-5. **Malla curricular interactiva** (RF-05 a RF-07, RF-11).
+5. **Malla curricular interactiva** (RF-05 a RF-07, RF-12).
 6. **Pie de página:** aviso de iniciativa estudiantil no oficial (RNF-05), enlace al formulario de comentarios (RF-08) y fecha de la última verificación (RNF-04).
 
 > Propuesta: el orden de las secciones 4 y 5 puede ajustarse según los resultados de la encuesta de validación (los temas más difíciles de encontrar van primero).
@@ -59,10 +59,10 @@ Propuesta:
 - **Tachar ramos:** con un toque, la tarjeta se marca como aprobada, cambia de color y queda tachada.
 - **Progreso:** arriba de la malla, una barra con el porcentaje de avance y el total de créditos aprobados sobre el total de la carrera (por ejemplo, "48 de 240 créditos").
 - **Créditos por semestre:** al pie de cada columna, la suma de créditos de ese semestre.
-- **Ramos ligados (prerrequisitos):** al tocar un ramo, se resaltan los ramos que lo habilitan y los que se desbloquean al aprobarlo. Los ramos que aún no se pueden tomar se ven atenuados.
-- **Leyenda de colores:** aprobado, disponible para tomar y bloqueado por prerrequisito.
+- **Ramos ligados (prerrequisitos, después del MVP):** al tocar un ramo, se resaltan los ramos que lo habilitan y los que se desbloquean al aprobarlo. Los ramos que aún no se pueden tomar se ven atenuados.
+- **Leyenda de colores:** aprobado y pendiente. Los estados disponible para tomar y bloqueado por prerrequisito llegan con RF-13, después del MVP.
 
-Requisitos relacionados: RF-12 (créditos, prioridad Alta) y RF-13 (prerrequisitos, prioridad Media). Los datos de créditos y prerrequisitos de cada ramo deben obtenerse de la malla oficial de la carrera.
+Requisitos relacionados: RF-12 (créditos, prioridad Alta) y RF-13 (prerrequisitos, prioridad Baja, fuera del MVP). Los datos de créditos y prerrequisitos de cada ramo deben obtenerse de la malla oficial de la carrera.
 
 ## Identidad visual
 

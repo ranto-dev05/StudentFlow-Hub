@@ -9,6 +9,7 @@ Esta sección permite retomar el proyecto sin releer toda la documentación. Si 
 ### 0.1 Lo esencial
 
 - **Para quién:** estudiantes nuevos de Ingeniería en Computación e Informática de la UNAB, generación de febrero de 2027.
+- **Equipo:** una sola persona (confirmado el 23-12-2026). Donde los documentos dicen "el equipo", decide la persona responsable del proyecto.
 - **Fecha que no se mueve:** publicación el 12-02-2027. Si falta tiempo, se recorta alcance, nunca lo de prioridad Alta.
 - **Qué es:** sitio estático en GitHub Pages, sin backend, sin cuentas y sin base de datos.
 - **Nunca:** guardar datos personales o la IP, usar cookies de seguimiento, usar logos o colores oficiales de la UNAB, ni inventar datos universitarios (correos, fechas, ramos, créditos). Si falta un dato oficial, se deja como pendiente y se pregunta.
@@ -73,6 +74,13 @@ El proyecto sigue **MC4D**, un método propio que junta lo más importante de tr
 **Prácticas de apoyo:** Kanban para organizar tareas pequeñas; Human-in-the-Loop y Human-Centered Design para que el criterio humano y la experiencia estudiantil guíen las decisiones; y la IA como colaboradora, no como sustituto de la dirección creativa o técnica.
 
 Estas metodologías deberán facilitar el desarrollo y no convertirse en una barrera para comenzar a implementar.
+
+**Proceso liviano** (desde el 23-12-2026, porque una sola persona desarrolla el proyecto):
+
+- Solo los incrementos SF-001 a SF-008 llevan carpeta en `docs/cambios/` con propuesta y escenarios. Las decisiones, los datos y los ajustes se resuelven en su Issue, con un comentario.
+- No se abren Issues nuevos mientras no se resuelvan los abiertos, salvo errores (bugs).
+- `PROJECT_STATUS.md` se actualiza los lunes y cuando cambia un hito.
+- Desde el 28-12-2026 la prioridad es programar. Los datos oficiales se cargan a medida que lleguen.
 
 ## 3. Identidad visual
 
@@ -208,7 +216,7 @@ No asumir que el historial del chat refleja el estado real del repositorio. No s
 
 ### Cierre de sesión
 
-Antes de terminar, proponer la actualización de `PROJECT_STATUS.md` con este formato, reemplazando el estado anterior (el historial queda en Git y en `SESSION_LOG.md`, si existe):
+Los lunes, o al cerrar una sesión en la que cambió un hito, proponer la actualización de `PROJECT_STATUS.md` con este formato, reemplazando el estado anterior (el historial queda en Git y en `SESSION_LOG.md`, si existe):
 
 ```markdown
 **Actualizado:** DD-MM-AAAA · **Hito:** H_ · **Incremento:** SF-___ · **Rama:** ___
@@ -244,7 +252,7 @@ Los colores, tipografías, imágenes, espaciados y componentes deberán seleccio
 | SF-004 | Inicio | Bienvenida y composición editorial revisadas por el equipo | `feature/homepage` |
 | SF-005 | Exploración | Categorías y accesos rápidos con destinos reales | `feature/resource-navigation` |
 | SF-006 | FAQ y recursos | Información estructurada, fuentes verificadas y búsqueda | `feature/student-resources` |
-| SF-007 | Malla curricular | Asignaturas, prerrequisitos y progreso local | `feature/curriculum` |
+| SF-007 | Malla curricular | Asignaturas, créditos y progreso local | `feature/curriculum` |
 | SF-008 | Calidad y publicación | Validación, compilación, CI/CD y despliegue del MVP | `chore/mvp-validation` |
 
 Los incrementos posteriores son propuestas sujetas al MVP aprobado. Dividirlos en tareas menores si es necesario. No mostrar controles que aparenten funcionar cuando todavía no están implementados; identificarlos como prototipos o no incorporarlos.
@@ -259,7 +267,7 @@ Los incrementos posteriores son propuestas sujetas al MVP aprobado. Dividirlos e
 | SF-004 | Diseñar la sección principal y el buscador (su funcionamiento llega en SF-006), incorporar textos cercanos al alumnado, seleccionar imágenes apropiadas y revisar la composición visual |
 | SF-005 | Crear categorías, incorporar accesos rápidos, diseñar contenidos destacados y organizar recursos estudiantiles |
 | SF-006 | Preguntas frecuentes, datos estructurados en JSON, búsqueda de información, guías universitarias, contactos, beneficios y enlaces oficiales |
-| SF-007 | Visualización de asignaturas, prerrequisitos, registro de asignaturas aprobadas, seguimiento del progreso y persistencia local |
+| SF-007 | Visualización de asignaturas y créditos, registro de asignaturas aprobadas, seguimiento del progreso y persistencia local |
 | SF-008 | Pruebas funcionales, revisión de accesibilidad, pruebas responsive, validación con estudiantes, compilación y despliegue |
 
 ### Roadmap inicial
