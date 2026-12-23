@@ -36,7 +36,7 @@ Una encuesta corta y anónima a estudiantes que ya vivieron su primer año en la
 | **Herramienta** | Google Forms, sin recopilar correos ni nombres (RNF-02). |
 | **Duración** | Menos de 3 minutos para responder. |
 | **Difusión** | Centro de alumnos y grupos de la carrera. |
-| **Plazo** | Una semana abierta. |
+| **Plazo** | Del 16-12-2026 al 06-01-2027 (se extendió; ver más abajo). |
 
 **Preguntas propuestas:**
 
@@ -54,6 +54,15 @@ Una encuesta corta y anónima a estudiantes que ya vivieron su primer año en la
 - Los temas más difíciles de encontrar (pregunta 3) definen qué contenido va primero y ayudan a revisar las prioridades de los requisitos.
 - La pregunta 5 confirma o descarta la barrera de la vergüenza identificada en el contexto, que justifica la sección "¿A quién acudo?" (RF-10).
 - Las respuestas abiertas alimentan las preguntas frecuentes.
+
+**Si no se alcanzan las 20 respuestas** (decidido el 23-12-2026, Issue #33): al cierre original, el 23-12-2026, la encuesta no tenía ninguna respuesta. Se aplica este plan:
+
+1. **Se extiende la encuesta hasta el 06-01-2027.** Una semana más no alcanzaba, por Navidad y Año Nuevo. La publicación no se mueve.
+2. **Se difunde de verdad** con el plan del Issue #31.
+3. **Se hacen entrevistas cortas a 5 u 8 estudiantes** de segundo y tercer año, en paralelo, con las mismas preguntas. Se anotan sin nombres ni datos personales (RNF-02).
+4. **Si al 06-01-2027 siguen sin haber datos suficientes,** se mantienen las prioridades actuales y se deja escrito que la validación no se logró. No se cambia ninguna prioridad sin datos.
+
+Los resultados reales se registran aquí al cerrar H3.
 
 ### Después de publicar: encuesta en la página
 
@@ -75,8 +84,8 @@ Primer hito: el día 12-12-2026 se inicia la documentación principal, antes de 
 | --- | --- | --- | --- |
 | **H0. Inicio de la documentación** | 12-12-2026 | Repositorio organizado y documentación base creada. | Fase 0 |
 | **H1. Documentación cerrada** | 15-12 al 19-12-2026 | Contexto, planificación, requisitos, arquitectura y diseño en `develop`. Se resuelven los Issues #6 y #7 y las decisiones de diseño (paleta y carrusel). Primera versión de la documentación en `main`. | Fases 1 a 3 |
-| **H2. Encuesta de validación** | 16-12 al 23-12-2026 | Encuesta abierta durante una semana, con al menos 20 respuestas. | Fase 1 |
-| **H3. Resultados de la encuesta** | 26-12 al 28-12-2026 | Problema validado o descartado. Se ajustan las prioridades de los requisitos según los resultados. | Fase 2 |
+| **H2. Encuesta de validación** | 16-12-2026 al 06-01-2027 | Encuesta abierta, con al menos 20 respuestas, y entrevistas cortas a 5 u 8 estudiantes. Se extendió el 23-12-2026 porque no tenía respuestas (Issue #33). | Fase 1 |
+| **H3. Resultados de la encuesta** | 07-01 al 08-01-2027 | Problema validado o descartado. Se ajustan las prioridades de los requisitos según los resultados. Va en paralelo con H5: ahí se empieza por la malla y las preguntas frecuentes esperan estos resultados. | Fase 2 |
 | **H4. Proyecto configurado y datos listos** | 28-12-2026 al 04-01-2027 | Proyecto creado con Vite, TypeScript y Tailwind CSS, publicado en GitHub Pages como página vacía. Datos oficiales de la malla (ramos, créditos y prerrequisitos), contactos y preguntas frecuentes cargados en archivos JSON. | Fase 4 |
 | **H5. Primer bloque de funcionalidades** | 04-01 al 17-01-2027 | Contactos y "¿A quién acudo?" (RF-01, RF-10), preguntas frecuentes (RF-02) y malla con ramos aprobados y créditos (RF-05, RF-06, RF-12). | Fase 4 |
 | **H6. Segundo bloque de funcionalidades** | 18-01 al 31-01-2027 | Guía de toma de ramos (RF-04) y requisitos no funcionales de prioridad Alta (celular, aviso no oficial, fecha de verificación, medición anónima). Si hay tiempo, los de prioridad Media: buscador, exportar progreso, prerrequisitos y formulario. | Fase 4 |
