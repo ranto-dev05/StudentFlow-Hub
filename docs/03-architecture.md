@@ -1,6 +1,6 @@
 # Arquitectura
 
-Cómo está construido StudentFlow-Hub: un sitio estático, sin servidor ni base de datos, publicado en GitHub Pages. Se documenta con los dos primeros niveles del modelo C4.
+Cómo está construido StudentFlow-Hub: un sitio estático, sin servidor ni base de datos, publicado en GitHub Pages. Se documenta con los dos primeros niveles del modelo C4, el pilar C4 de MC4D (sección 2 de [FORMA_DE_TRABAJO.md](FORMA_DE_TRABAJO.md)).
 
 ## 1. Datos clave
 

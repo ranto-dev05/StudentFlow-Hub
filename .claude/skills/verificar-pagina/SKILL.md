@@ -17,10 +17,10 @@ description: Compila la página, la levanta en la vista previa de producción, r
    ```
 3. Revisar en la vista previa:
    - La página carga sin errores en la consola.
-   - Los criterios de "Cómo se sabe que está listo" de la propuesta.
+   - Cada escenario de la propuesta, uno por uno.
    - Anchos de 360 px y 1280 px.
    - Ningún dato personal visible y aviso de iniciativa no oficial (RNF-05), cuando exista.
-4. Escribir `docs/cambios/<cambio>/verificacion.md` con la plantilla de `docs/cambios/README.md`.
+4. Escribir `docs/cambios/<cambio>/verificacion.md` con la plantilla de `docs/cambios/README.md`: una fila por escenario.
 5. Informar el resultado: **Aprobado** o **Con errores**, con el detalle.
 
 ## Reglas
