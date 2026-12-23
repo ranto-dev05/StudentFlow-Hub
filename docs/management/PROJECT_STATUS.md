@@ -36,7 +36,6 @@ Las decisiones abiertas están en la sección 0.4 de `docs/FORMA_DE_TRABAJO.md`.
 - **Encuesta de validación:** está abierta, sin respuestas al 17-12-2026.
 - **DGDE:** falta verificar su nombre oficial y sus funciones.
 - **Equipo:** faltan los integrantes y sus roles.
-- **Licencia:** el repositorio tiene un archivo `LICENSE` (MIT). Falta que el equipo lo confirme.
 - **Mesa de Estudiante de Apoyo:** falta confirmar su nombre oficial y si se agrega a los contactos (RF-01).
 
 ## Próximo paso

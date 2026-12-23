@@ -1,12 +1,44 @@
 # AGENTS.md
 
-Reglas de colaboración y recuperación de contexto para agentes de IA.
+Guía para agentes de IA que trabajan en StudentFlow-Hub.
 
-Antes de trabajar en el repositorio, los agentes deben leer:
+| Dato | Valor |
+| --- | --- |
+| Repositorio | `ranto-dev05/StudentFlow-Hub` |
+| Rama de integración | `develop` (ramas nuevas siempre desde aquí) |
+| Rama estable | `main` (solo recibe `develop` por Pull Request) |
+| Idioma | Español para documentos, commits, Issues y Pull Requests |
 
-1. `README.md`
-2. `docs/00-project-context.md`
-3. `docs/management/PROJECT_STATUS.md`
-4. `docs/FORMA_DE_TRABAJO.md` (la sección 0 indica qué más leer según la tarea)
+## Leer primero
 
-> Documento pendiente de elaboración.
+1. `docs/management/PROJECT_STATUS.md`: estado actual y próximo paso.
+2. `docs/FORMA_DE_TRABAJO.md`: su sección 0 resume el proyecto e indica qué más leer según la tarea.
+3. `docs/management/BACKLOG.md`: orden y estado de los cambios.
+
+Verificar el estado real con `git status` y los Issues abiertos; no confiar solo en el historial del chat.
+
+## Reglas que no se rompen
+
+- **Nunca datos personales en el repositorio:** correos, nombres completos, teléfonos, RUT ni capturas que los muestren. Lo que entra en un commit queda en el historial (Issues #24 y #34).
+- **Nunca inventar datos universitarios:** ramos, créditos, fechas ni contactos. Si falta un dato oficial, queda como pendiente.
+- **Nunca usar logos ni colores oficiales de la UNAB.**
+- **Siempre** enlace a la fuente oficial y fecha de verificación en cada sección.
+- **Conservar las palabras de quien escribió** un documento: corregir lo mínimo.
+- **No hacer commit, push ni merge** sin autorización. No integrar directo en `main` ni en `develop`.
+
+## Flujo de un cambio
+
+| Paso | Acción | Skill |
+| --- | --- | --- |
+| 1 | Crear la carpeta del cambio y su propuesta | `/nuevo-cambio` |
+| 2 | Esperar la aprobación del equipo | — |
+| 3 | Implementar solo lo aprobado, en una rama desde `develop` | — |
+| 4 | Probar y registrar resultados reales | `/verificar-pagina` |
+| 5 | Abrir un Pull Request hacia `develop` con `Closes #N` | — |
+| 6 | Actualizar el estado del proyecto | `/cerrar-sesion` |
+
+Las skills están en `.claude/skills/`. Las plantillas de cada cambio, en `docs/cambios/README.md`.
+
+## Etiquetas de GitHub
+
+Cada Issue lleva una prioridad (`priority: high`, `priority: medium` o `priority: low`) y al menos un tipo (`feature`, `design`, `data`, `documentation`, `chore`, `bug`, `accessibility` o `question`).

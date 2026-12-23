@@ -10,7 +10,7 @@ Plataforma web creada por estudiantes para orientar a quienes ingresan a Ingenie
 | Publicación | 12-02-2027, en GitHub Pages |
 | Stack | HTML5, TypeScript, Tailwind CSS y Vite |
 | Datos | Contenido en JSON; el avance de la malla queda solo en el navegador |
-| Licencia | [MIT](LICENSE), por confirmar con el equipo |
+| Licencia | [MIT](LICENSE) para el código; los datos universitarios pertenecen a sus fuentes oficiales |
 
 ## Por qué existe
 
@@ -64,4 +64,4 @@ npm run build    # compila la versión para publicar
 | [Forma de trabajo](docs/FORMA_DE_TRABAJO.md) | Proceso e incrementos |
 | [Estado del proyecto](docs/management/PROJECT_STATUS.md) | Avance y próximo paso |
 
-Para participar, lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA parten por [AGENTS.md](AGENTS.md).
+Para participar, lee [CONTRIBUTING.md](CONTRIBUTING.md). Los agentes de IA parten por [AGENTS.md](AGENTS.md); Claude Code, por [CLAUDE.md](CLAUDE.md).
