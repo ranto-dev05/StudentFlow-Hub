@@ -67,4 +67,4 @@ Estudiantes nuevos de Ingeniería en Computación e Informática de la UNAB, en 
 
 ## Equipo
 
-> Pendiente: integrantes y roles, cuando el equipo esté definido.
+Una sola persona desarrolla el proyecto (confirmado el 23-12-2026). Se encarga del desarrollo, los datos, la documentación y el mantenimiento.

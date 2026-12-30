@@ -1,13 +1,13 @@
 # Cambios
 
-Cada cambio tiene su propia carpeta, para saber por qué se hizo, cómo se hizo y si funcionó.
+Cada cambio tiene su propia carpeta, para saber por qué se hizo, cómo se hizo y si funcionó. Es el pilar D (SDD) de MC4D: se especifica antes de programar.
 
 | Archivo | Responde | Cuándo se escribe |
 | --- | --- | --- |
-| `propuesta.md` | ¿Por qué y qué cambia? | Antes de empezar |
+| `propuesta.md` | ¿Por qué, qué cambia y cómo se comprueba? | Antes de empezar |
 | `diseno.md` | ¿Qué decisiones se tomaron y qué se descartó? | Solo si hay decisiones relevantes |
 | `tareas.md` | ¿Qué pasos faltan? | Al aprobar la propuesta |
-| `verificacion.md` | ¿Qué se probó y qué resultó? | Después de probar, con resultados reales |
+| `verificacion.md` | ¿Se cumplió cada escenario? | Después de probar, con resultados reales |
 
 **Nombre de la carpeta:** el ID y un nombre corto, por ejemplo `SF-001-fundamentos`. El estado de cada cambio se lleva en el [backlog](../management/BACKLOG.md).
 
@@ -21,9 +21,17 @@ Cada cambio tiene su propia carpeta, para saber por qué se hizo, cómo se hizo 
 ## Por qué
 ## Qué cambia
 ## Qué no incluye
-## Cómo se sabe que está listo
+## Escenarios
+
+### Escenario: nombre (RF-__)
+- **Dado** (situación inicial)
+- **Cuando** (acción)
+- **Entonces** (resultado que se puede comprobar)
+
 ## Dudas abiertas
 ```
+
+Cada escenario indica el requisito que cumple, para seguir el camino requisito → escenario → verificación.
 
 ### diseno.md
 
@@ -43,8 +51,8 @@ Cada cambio tiene su propia carpeta, para saber por qué se hizo, cómo se hizo 
 
 **Fecha:** · **Rama:** · **Dirección probada:**
 
-| Qué se probó | Resultado |
-| --- | --- |
+| Escenario | Cómo se probó | Resultado |
+| --- | --- | --- |
 
 **Conclusión:**
 ```

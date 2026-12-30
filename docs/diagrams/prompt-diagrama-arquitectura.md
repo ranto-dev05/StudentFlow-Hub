@@ -12,10 +12,7 @@ El diagrama deberá representar las relaciones entre:
 - Necesidades del alumnado.
 - Planificación.
 - Análisis de requisitos.
-- MVP.
-- SDLC.
-- C4 Model.
-- Documentation-Driven Development.
+- Metodología MC4D: MVP, C4 (niveles 1 y 2) y SDD (Spec-Driven Development).
 - Context Engineering.
 - Agentes de inteligencia artificial.
 - Desarrolladores.

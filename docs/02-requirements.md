@@ -20,11 +20,11 @@ Lo que el estudiante puede hacer en la plataforma.
 | RF-08 | El estudiante puede dejar comentarios sobre su experiencia con la página mediante un formulario externo enlazado. | Media |
 | RF-09 | El estudiante puede acceder a las redes sociales oficiales y equipos estudiantiles (comunidad estudiantil). | Baja |
 | RF-10 | El estudiante puede consultar una sección "¿A quién acudo?", que indica a qué contacto dirigirse según su situación (por ejemplo: problemas con la toma de ramos, dudas sobre becas o apoyo emocional). | Alta |
-| RF-11 | El estudiante puede exportar su progreso de la malla a un archivo e importarlo en otro dispositivo o navegador. | Media |
+| RF-11 | El estudiante puede exportar su progreso de la malla a un archivo e importarlo en otro dispositivo o navegador. | Baja |
 | RF-12 | El estudiante puede ver los créditos de cada ramo, el total de cada semestre y los créditos aprobados sobre el total de la carrera. | Alta |
-| RF-13 | El estudiante puede ver con qué ramos va ligado cada ramo (prerrequisitos): cuáles lo habilitan, cuáles se desbloquean al aprobarlo y cuáles aún no puede tomar. | Media |
+| RF-13 | El estudiante puede ver con qué ramos va ligado cada ramo (prerrequisitos): cuáles lo habilitan, cuáles se desbloquean al aprobarlo y cuáles aún no puede tomar. | Baja |
 
-> La comunidad estudiantil (RF-09) queda fuera del MVP: se retoma en una versión posterior.
+> La comunidad estudiantil (RF-09), exportar el progreso (RF-11) y los prerrequisitos (RF-13) quedan fuera del MVP: se retoman en una versión posterior. RF-11 y RF-13 salieron el 23-12-2026, al confirmarse que una sola persona desarrolla el proyecto.
 
 ## Requisitos no funcionales
 
