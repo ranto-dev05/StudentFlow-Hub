@@ -20,6 +20,9 @@ Verificar el estado real con `git status` y los Issues abiertos; no confiar solo
 ## Reglas que no se rompen
 
 - **Nunca datos personales en el repositorio:** correos, nombres completos, teléfonos, RUT ni capturas que los muestren. Lo que entra en un commit queda en el historial (Issues #24 y #34).
+- **Nunca direcciones de red reales en el repositorio ni en los Issues:** direcciones IP (como la línea `Network` de Vite), nombres de redes wifi ni capturas que los muestren. `localhost` sí se puede usar, porque cada persona llega a su propio computador.
+- **Issues solo para fallas o bugs de la página.** Las pruebas pendientes, las tareas y las decisiones se registran en `docs/cambios/` y en `docs/management/PROJECT_STATUS.md`.
+- **Consultar antes de cada cambio:** mostrar el texto exacto y esperar una respuesta pensada de la responsable del proyecto. Aprobar un plan no aprueba sus textos.
 - **Nunca inventar datos universitarios:** ramos, créditos, fechas ni contactos. Si falta un dato oficial, queda como pendiente.
 - **Nunca usar logos ni colores oficiales de la UNAB.**
 - **Siempre** enlace a la fuente oficial y fecha de verificación en cada sección.

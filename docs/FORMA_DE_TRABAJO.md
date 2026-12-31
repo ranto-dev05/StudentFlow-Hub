@@ -50,7 +50,6 @@ No asumir una respuesta: si la tarea depende de una de estas, preguntar. Al reso
 |---|---|---|
 | 2 | Tipografía: Space Grotesk y DM Sans, o la fuente del sistema que propone `04-design.md` por velocidad de carga (RNF-11) | SF-002 |
 | 5 | Contactos y guías quedan en SF-006. Falta confirmar que ahí se incluyen "¿A quién acudo?" (RF-10) y la guía de toma de ramos (RF-04), ambas de prioridad Alta | SF-006 |
-| 6 | Publicar la página vacía en GitHub Pages en H4, como indica el cronograma, o recién en SF-008 | SF-001, SF-008 |
 | 7 | Beneficios: está en SF-006, pero no tiene requisito en `02-requirements.md` | SF-006 |
 
 ## 1. Propósito

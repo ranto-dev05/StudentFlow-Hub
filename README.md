@@ -6,7 +6,7 @@ Plataforma web creada por estudiantes para orientar a quienes ingresan a Ingenie
 
 | Dato | Valor |
 | --- | --- |
-| Estado | Encuesta de validación (hito H2), todavía sin código |
+| Estado | Proyecto configurado con Vite, TypeScript y Tailwind CSS (SF-001, hito H4) |
 | Publicación | 12-02-2027, en GitHub Pages |
 | Stack | HTML5, TypeScript, Tailwind CSS y Vite |
 | Datos | Contenido en JSON; el avance de la malla queda solo en el navegador |
@@ -33,12 +33,13 @@ Más detalle en el [contexto del proyecto](docs/00-project-context.md).
 
 ## Inicio rápido
 
-Disponible cuando se complete [SF-001](docs/cambios/SF-001-fundamentos/propuesta.md). Requiere Node.js LTS.
+Requiere Node.js LTS (22.12 o superior).
 
 ```bash
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # compila la versión para publicar
+npm run preview  # muestra la versión compilada en http://localhost:4173/StudentFlow-Hub/
 ```
 
 ## Cómo trabajamos
