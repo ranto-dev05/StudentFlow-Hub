@@ -45,7 +45,7 @@ Lighthouse viene incluido en Chrome: `F12` → pestaña **Lighthouse** → modo 
 
 ### 2.4 Validación de los datos
 
-El contenido vive en archivos JSON (RNF-09), y un error en ellos rompe la página sin que el código cambie. Un script en Python, ubicado en `scripts/`, revisa antes de cada integración que:
+El contenido vive en archivos JSON (RNF-09) en `src/data/`. Un JSON mal escrito detiene la compilación, pero un dato incompleto, como un contacto sin fuente, puede llegar a la página. Un script en Python, ubicado en `scripts/`, revisa antes de cada integración que:
 
 - todos los archivos JSON tengan un formato válido;
 - cada ramo tenga nombre, código, semestre y créditos mayores que cero;
