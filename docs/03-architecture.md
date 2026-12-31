@@ -64,7 +64,7 @@ flowchart TB
 **Flujo de datos:**
 
 1. El navegador descarga la página desde GitHub Pages.
-2. La aplicación lee los archivos JSON y muestra cada sección. Si un archivo no carga, muestra un mensaje de respaldo (RNF-07).
+2. La aplicación muestra cada sección con el contenido de los archivos JSON, que vienen incluidos en la página al compilar.
 3. Si el estudiante ya había marcado ramos, recupera su progreso desde LocalStorage.
 4. Cada ramo marcado o desmarcado se guarda de inmediato en LocalStorage (RNF-06).
 5. Para cambiar de dispositivo, el estudiante exporta su progreso a un archivo y lo importa en el otro (RF-11, después del MVP).
@@ -118,10 +118,10 @@ Ningún dato universitario se inventa: si falta, queda como pendiente.
 
 | Contenido | Archivo | Fuente oficial | Estado |
 | --- | --- | --- | --- |
-| Malla y créditos (prerrequisitos, después del MVP) | `public/data/malla.json` | Malla oficial de la carrera | Pendiente |
-| Contactos | `public/data/contactos.json` | Directoras de carrera y DGDE | Pendiente |
-| Preguntas frecuentes | `public/data/preguntas.json` | Sitios oficiales de la UNAB; la encuesta sugiere los temas | Pendiente |
-| Guía de toma de ramos | `public/data/toma-de-ramos.json` e imágenes en `public/images/` | Proceso oficial de inscripción | Pendiente |
+| Malla y créditos (prerrequisitos, después del MVP) | `src/data/malla.json` | Malla oficial de la carrera | Pendiente |
+| Contactos | `src/data/contactos.json` | Directoras de carrera y DGDE | Pendiente |
+| Preguntas frecuentes | `src/data/preguntas.json` | Sitios oficiales de la UNAB; la encuesta sugiere los temas | Pendiente |
+| Guía de toma de ramos | `src/data/toma-de-ramos.json` e imágenes en `public/images/` | Proceso oficial de inscripción | Pendiente |
 
 Cada registro incluye el enlace a su fuente y la fecha de verificación (RNF-03, RNF-04).
 
@@ -131,7 +131,7 @@ Cada registro incluye el enlace a su fuente y la fecha de verificación (RNF-03,
 | --- | --- | --- |
 | Sitio estático, sin backend | La primera versión no necesita cuentas ni datos compartidos; es gratis y más seguro. | Restricciones |
 | Contenido en JSON | Se actualiza sin tocar el código. | RNF-09, riesgos 1 y 8 |
-| JSON en `public/data/` | Se pueden corregir datos sin recompilar, y la página puede avisar si un archivo no carga. Propuesta, se confirma en SF-001. | RNF-07 |
+| JSON en `src/data/` | Se incluyen al compilar: TypeScript detecta errores en los datos y el workflow no publica una versión rota. Corregir un dato siempre pasa por `main`, así que cargarlos aparte no ahorraba nada. Decidido el 31-12-2026 (#25). | RNF-09 |
 | Progreso en LocalStorage | Guarda el avance sin servidor ni datos personales. | RNF-02, RNF-06 |
 | Exportar e importar el progreso | Compensa la falta de sincronización. Después del MVP. | RF-11, riesgo 6 |
 | Sin framework frontend | El alcance no lo requiere y reduce lo que hay que aprender. | — |
