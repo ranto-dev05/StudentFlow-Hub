@@ -94,7 +94,7 @@ El progreso nunca se envía a un servidor.
 | Integración | Los cambios llegan a `develop` por Pull Request |
 | Ruta base | `/StudentFlow-Hub/`: se configura como `base` en `vite.config.ts`, o la página publicada se ve en blanco |
 | Fuente de Pages | GitHub Actions (por activar) |
-| Primera publicación | Por decidir: página vacía en H4 o recién en SF-008 |
+| Primera publicación | Página mínima en H4, dentro de SF-001 (decidido el 31-12-2026) |
 
 El proceso paso a paso está en [despliegue](06-deployment.md).
 

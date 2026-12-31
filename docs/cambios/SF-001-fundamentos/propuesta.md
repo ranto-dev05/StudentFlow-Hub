@@ -9,6 +9,7 @@ Todavía no hay código. Antes de diseñar, el equipo necesita una página míni
 - Se configuran Vite, TypeScript y Tailwind CSS.
 - Se crea la estructura inicial de `src/` y `public/`.
 - La página muestra un texto simple que confirma que el entorno funciona.
+- La página se publica en GitHub Pages: al integrar en `main`, GitHub Actions la compila y la publica (decidido el 31-12-2026, Issue #43).
 
 ## Qué no incluye
 
@@ -31,6 +32,11 @@ Navegación, buscador, malla ni identidad visual. Eso llega desde SF-002.
 - **Cuando** se abre en un computador y en un celular de 360 px de ancho
 - **Entonces** el texto se lee completo, sin desplazamiento horizontal
 
+### Escenario: publicar la página
+- **Dado** SF-001 integrado en `main` y GitHub Pages activado con GitHub Actions como fuente
+- **Cuando** termina el workflow de publicación
+- **Entonces** la página abre en `https://ranto-dev05.github.io/StudentFlow-Hub/`, en un computador y en un celular real, sin errores en la consola
+
 ## Dudas abiertas
 
-- ¿La página vacía se publica en GitHub Pages en H4 o recién en SF-008?
+Ninguna. La página se publica en H4, como indica el cronograma de `docs/01-planning.md` (decidido el 31-12-2026).

@@ -22,7 +22,7 @@ Los cambios que no superen las validaciones deberán corregirse antes de ser int
 ## Por configurar
 
 - [ ] Activar GitHub Pages con GitHub Actions como fuente (Settings → Pages).
-- [ ] Configurar `base: '/StudentFlow-Hub/'` en `vite.config.ts`.
+- [x] Configurar `base: '/StudentFlow-Hub/'` en `vite.config.ts` (SF-001; se aplica al compilar y en la vista previa).
 - [ ] Crear el workflow que compila y publica al integrar en `main`.
 - [ ] Probar la versión publicada en celular y computador.
 
