@@ -45,7 +45,7 @@ Las decisiones abiertas están en la sección 0.4 de `docs/FORMA_DE_TRABAJO.md`.
 ## Bloqueos y preguntas para el equipo
 
 - **Encuesta de validación:** en esta sesión no se revisó si llegaron respuestas. El plan sin respuestas está en `docs/01-planning.md` (Issue #33).
-- **Publicación:** sigue abierta la decisión de publicar en GitHub Pages en H4 o en SF-008 (decisión n.º 6).
+- **Prueba en celular real:** el firewall de Windows bloquea la conexión al servidor local (Issue #43). Se resuelve publicando en GitHub Pages dentro de SF-001 (decidido el 31-12-2026).
 - **DGDE:** falta verificar su nombre oficial y sus funciones.
 - **Mesa de Estudiante de Apoyo:** falta confirmar su nombre oficial y si se agrega a los contactos (RF-01).
 
