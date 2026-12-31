@@ -11,9 +11,11 @@ La página se prueba en tres lugares, de menor a mayor parecido con lo que verá
 | Entorno | Para qué sirve | Cómo se levanta | Dirección |
 | --- | --- | --- | --- |
 | **Local (desarrollo)** | Probar mientras se programa. Los cambios se ven al guardar, sin recargar. | `npm run dev` | `http://localhost:5173` |
-| **Local en el celular** | Probar en un teléfono real sin publicar nada. El computador y el celular deben estar en la misma red wifi. | `npm run dev -- --host` | La dirección `Network` que muestra la terminal (por ejemplo, `http://192.168.1.10:5173`) |
+| **Local en el celular** | Probar en un teléfono real sin publicar nada. El computador y el celular deben estar en la misma red wifi. | `npm run dev -- --host` | La dirección `Network` que muestra la terminal (no se anota en el repositorio) |
 | **Vista previa de producción** | Probar la versión compilada, igual a la que se publicará. | `npm run build` y luego `npm run preview` | `http://localhost:4173` |
 | **Producción** | La página publicada para los estudiantes. Solo recibe lo que se integra a `main`. | GitHub Pages (automático) | La dirección de GitHub Pages del repositorio |
+
+> **Cuidado con la privacidad.** La dirección `Network` de Vite es la de tu red y no se escribe en archivos, Issues ni capturas que se suban al repositorio. El 31-12-2026, al probar en un celular, una dirección real quedó a la vista en una captura compartida durante el trabajo. Fue un error humano y no llegó al repositorio. Si vuelve a pasar: borrarla antes del commit y, si ya se subió, avisar para limpiar el historial.
 
 **Regla:** nada llega a producción sin haberse probado antes en local y en la vista previa.
 

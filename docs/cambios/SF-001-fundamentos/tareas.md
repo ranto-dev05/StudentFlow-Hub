@@ -12,4 +12,4 @@
 - [ ] Crear el workflow de GitHub Actions que publica en GitHub Pages al integrar en `main`.
 - [ ] Activar GitHub Pages con GitHub Actions como fuente (Settings → Pages).
 - [ ] Llevar SF-001 a `develop` y después a `main`.
-- [ ] Abrir la página publicada en computador y en un celular real, y cerrar el Issue #43.
+- [ ] Abrir la página publicada en computador y en un celular real, y anotar el resultado en `verificacion.md`.
