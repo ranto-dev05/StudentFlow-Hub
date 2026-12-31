@@ -7,7 +7,7 @@ Plataforma web creada por estudiantes para orientar a quienes ingresan a Ingenie
 | Dato | Valor |
 | --- | --- |
 | Estado | Proyecto configurado con Vite, TypeScript y Tailwind CSS (SF-001, hito H4) |
-| Publicación | 12-02-2027, en GitHub Pages |
+| Publicación | 12-02-2027, en GitHub Pages. Versión en construcción: https://ranto-dev05.github.io/StudentFlow-Hub/ |
 | Stack | HTML5, TypeScript, Tailwind CSS y Vite |
 | Datos | Contenido en JSON; el avance de la malla queda solo en el navegador |
 | Licencia | [MIT](LICENSE) para el código; los datos universitarios pertenecen a sus fuentes oficiales |

@@ -8,7 +8,7 @@ Cambios del proyecto en orden de trabajo. El detalle de cada uno va en su carpet
 
 | Cambio | Alcance | Requisitos | Estado |
 | --- | --- | --- | --- |
-| [SF-001](../cambios/SF-001-fundamentos/propuesta.md) | Vite, TypeScript, Tailwind CSS y página mínima | — | En curso |
+| [SF-001](../cambios/SF-001-fundamentos/propuesta.md) | Vite, TypeScript, Tailwind CSS y página mínima | — | Listo |
 | SF-002 | Colores, tipografías y contraste | RNF-08 | Pendiente |
 | SF-003 | Encabezado, navegación y footer | RF-08, RNF-01, RNF-05 | Pendiente |
 | SF-004 | Inicio y bienvenida | RNF-01 | Pendiente |
