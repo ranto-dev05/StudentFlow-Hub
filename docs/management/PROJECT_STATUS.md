@@ -2,61 +2,63 @@
 
 Estado actual y próximo paso. Se actualiza cada lunes y cuando cambia un hito, reemplazando el estado anterior (el historial queda en Git).
 
-**Actualizado:** 23-12-2026 · **Hito:** H2, encuesta de validación (extendida hasta el 06-01-2027) · **Incremento:** SF-001 propuesto, sin iniciar · **Rama:** `docs/trabajo-individual`
+**Actualizado:** 30-12-2026 · **Hito:** H4, proyecto configurado y datos listos · **Incremento:** SF-001, en curso · **Rama:** `chore/initial-setup`
 
 ## Resumen
 
-El hito H1 se cerró el 17-12-2026: la primera versión de la documentación está en `main` (Pull Request #20). Todavía no hay código: `src/`, `public/`, `scripts/` y `tests/` están vacías y no existe `package.json`.
+Empezó el código. SF-001 está aprobado y su base técnica quedó en la rama `chore/initial-setup` (commit `09eb331`): Vite 8, TypeScript 7 y Tailwind CSS 4, con una página que muestra el título del proyecto. Falta verificarlo y abrir el Pull Request hacia `develop`.
 
-Desde entonces, `develop` sumó la metodología MC4D, `AGENTS.md`, la licencia y la propuesta del Issue #35. Llevarlos a `main` se sigue en el Issue #38.
+Antes de empezar, `develop` se llevó a `main` con el Pull Request #42, que cerró el Issue #38.
 
-## Hecho
+## Hecho y verificado
 
-| Documento | Estado |
+| Qué | Cómo se comprobó |
 | --- | --- |
-| Contexto, planificación, requisitos, arquitectura, diseño y pruebas | En `main` |
-| README, forma de trabajo, backlog y `docs/cambios/` | En `main` |
-| Despliegue (`06`) y mantenimiento (`07`) | Sin contenido todavía |
+| `develop` integrado en `main` (#42) | `git diff origin/main origin/develop` sin diferencias |
+| Dependencias instaladas | `npm install`: 0 vulnerabilidades |
+| La página levanta en local | `npm run dev` abre en `http://localhost:5173`; consola sin errores después de agregar el ícono vacío |
+| La compilación funciona | `npm run build` termina sin errores y genera `dist/` |
+| Ancho de 360 px | Vista de dispositivo del navegador: el título se lee completo, sin desplazamiento horizontal |
 
-**Decisiones tomadas en H1:**
+**Decisiones del 30-12-2026:**
 
-- La comunidad estudiantil (RF-09) y el carrusel quedan fuera del MVP.
-- Los demás requisitos mantienen su prioridad.
-- La paleta es la de la sección 3 de `docs/FORMA_DE_TRABAJO.md`.
+- SF-001 queda aprobado.
+- La responsable del proyecto escribe el código de la página; el agente explica, guía y revisa, y no construye páginas ni componentes por su cuenta.
+- La ruta base `/StudentFlow-Hub/` se aplica al compilar y en la vista previa; en desarrollo se usa la raíz.
+- El ícono de la pestaña queda vacío hasta SF-002, junto con la identidad visual.
 
-**Decisiones del 23-12-2026:**
+## Implementado sin validar
 
-- Una sola persona desarrolla el proyecto.
-- Exportar el progreso (RF-11) y los prerrequisitos (RF-13) salen del MVP.
-- Proceso liviano: carpetas en `docs/cambios/` solo para SF-001 a SF-008, sin Issues nuevos y estado actualizado los lunes (sección 2 de `docs/FORMA_DE_TRABAJO.md`).
-- La revisión automática mensual de la malla (#35) queda para después del MVP.
+- La prueba en un celular real (escenario de RNF-01). Hasta ahora solo se probó con la vista de dispositivo del navegador.
+- `verificacion.md` de SF-001 está sin escribir.
 
 ## Pendiente
 
-- [ ] Difundir la encuesta (#31) y reunir al menos 20 respuestas antes del 06-01-2027 (H2).
-- [ ] Si al 30-12-2026 la encuesta sigue sin respuestas, hacer entrevistas cortas a 3 o 5 estudiantes de segundo y tercer año, sin datos personales (H2).
+- [ ] Escribir `docs/cambios/SF-001-fundamentos/verificacion.md` y probar en un celular real.
+- [ ] Actualizar el README y abrir el Pull Request de SF-001 hacia `develop`.
+- [ ] Revisar las respuestas de la encuesta (#31). Si no hay, hacer entrevistas cortas a 3 o 5 estudiantes de segundo y tercer año, sin datos personales (H2, cierre el 06-01-2027).
 - [ ] Revisar los resultados y ajustar las prioridades (H3, 07-01 al 08-01-2027).
-- [ ] Aprobar la propuesta de SF-001, en `docs/cambios/SF-001-fundamentos/` (antes de H4).
 - [ ] Reunir los datos oficiales de la malla, los contactos y las preguntas frecuentes (H4).
 
 Las decisiones abiertas están en la sección 0.4 de `docs/FORMA_DE_TRABAJO.md`.
 
 ## Bloqueos y preguntas para el equipo
 
-- **Encuesta de validación:** cerró el 23-12-2026 sin respuestas. Se extendió hasta el 06-01-2027, con difusión y, si hace falta, entrevistas (plan en `docs/01-planning.md`, Issue #33).
+- **Encuesta de validación:** en esta sesión no se revisó si llegaron respuestas. El plan sin respuestas está en `docs/01-planning.md` (Issue #33).
+- **Publicación:** sigue abierta la decisión de publicar en GitHub Pages en H4 o en SF-008 (decisión n.º 6).
 - **DGDE:** falta verificar su nombre oficial y sus funciones.
 - **Mesa de Estudiante de Apoyo:** falta confirmar su nombre oficial y si se agrega a los contactos (RF-01).
 
 ## Próximo paso
 
-Difundir la encuesta extendida (#31). El 30-12-2026, si sigue sin respuestas, coordinar las entrevistas.
+Escribir `verificacion.md` de SF-001 con los resultados de esta sesión.
 
 ## Próximos hitos
 
 | Hito | Fechas |
 | --- | --- |
-| H2. Cierre de la encuesta extendida | 06-01-2027 |
 | H4. Proyecto configurado y datos listos (incluye SF-001) | 28-12-2026 al 04-01-2027 |
+| H2. Cierre de la encuesta extendida | 06-01-2027 |
 | H3. Resultados de la encuesta | 07-01 al 08-01-2027 |
 | H5. Primer bloque de funcionalidades | 04-01 al 17-01-2027 |
 | H8. Publicación | 08-02 al 12-02-2027 |
