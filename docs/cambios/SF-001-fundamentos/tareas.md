@@ -6,10 +6,10 @@
 - [x] Configurar Tailwind CSS.
 - [x] Levantar la página con `npm run dev`.
 - [x] Compilar con `npm run build`.
-- [ ] Revisarla en computador y celular.
+- [x] Revisarla en computador y celular.
 - [x] Escribir `verificacion.md`: cómo se levantó la página, con los comandos usados y los resultados reales.
 - [x] Actualizar el README y el backlog.
 - [x] Crear el workflow de GitHub Actions que publica en GitHub Pages al integrar en `main`.
 - [x] Activar GitHub Pages con GitHub Actions como fuente (Settings → Pages).
-- [ ] Llevar SF-001 a `develop` y después a `main`.
-- [ ] Abrir la página publicada en computador y en un celular real, y anotar el resultado en `verificacion.md`.
+- [x] Llevar SF-001 a `develop` y después a `main`.
+- [x] Abrir la página publicada en computador y en un celular real, y anotar el resultado en `verificacion.md`.
